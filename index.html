@@ -3,399 +3,498 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <link rel="stylesheet" href="index.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdn.hugeicons.com/font/hgi-stroke-rounded.css"
+    <meta
+      name="description"
+      content="Zama delivers local Bhutanese produce, groceries, and meal kits from named farms to your kitchen."
     />
+    <title>Zama | Local Farm Boxes and Meal Kits</title>
+    <link rel="stylesheet" href="index.css" />
   </head>
   <body>
-    <!--Header-->
-    <div class="header">
-      <div class="logo">
-        <img src="assets/zama_logo.png" alt="logo" />
-      </div>
-      <div class="nav">
-        <div>Our Team</div>
-        <div>How it Works</div>
-        <div>Subscriptions</div>
-        <div>Meal Kits</div>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Zama home">
+        <img src="assets/zama_logo.png" alt="Zama" />
+      </a>
 
-        <div class="cta-btn">
-          <button>Farm Partner</button>
-          <button>Join Waitlist</button>
-        </div>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#farmers">Our Team</a>
+        <a href="#how-it-works">How it Works</a>
+        <a href="#subscriptions">Subscriptions</a>
+        <a href="#meal-kits">Meal Kits</a>
+      </nav>
+
+      <div class="header-actions" aria-label="Primary actions">
+        <a class="btn btn-ghost" href="#farmers">Farm Partner</a>
+        <a class="btn btn-primary" href="#waitlist">Join Waitlist</a>
       </div>
-    </div>
-    <div class="container">
-      <!--Hero Section-->
-      <div class="hero">
+    </header>
+
+    <main id="top">
+      <section class="hero section-shell" aria-labelledby="hero-title">
         <div class="hero-content">
-          <button>Bhutan’s First Farm to Kitchen Delivery</button>
-          <h1>Local Products to your door. No Middleman.</h1>
-          <p>
+          <p class="eyebrow">Bhutan's First Farm to Kitchen Delivery</p>
+          <h1 id="hero-title">Local Products to your door. No Middleman.</h1>
+          <p class="hero-copy">
             Fresh groceries, meal kits, wellness essentials and local farm
-            products — delivered when you need them.
+            products, delivered when you need them.
           </p>
-          <input type="text" placeholder="your@email.com" />
-          <button>Join Waitlist</button>
-        </div>
-        <div class="hero-img">
-          <img src="assets/hero.png" alt="hero" />
-        </div>
-      </div>
 
-      <!--Feature Section-->
-      <div class="features">
-        <div>Farm-to -door Freshness</div>
-        <div>100% locally sourced</div>
-        <div>Doorstep delivery</div>
-        <div>Zero waste packaging</div>
-      </div>
+          <form class="waitlist-form" id="waitlist" aria-label="Join waitlist">
+            <label class="sr-only" for="email">Email address</label>
+            <input id="email" type="email" placeholder="your@email.com" />
+            <button class="btn btn-primary" type="submit">Join Waitlist</button>
+          </form>
+        </div>
 
-      <!--Solution Section-->
-      <div class="solution">
-        <div class="solution-item">
-          <div class="solution-img">
-            <img src="/assets/Frame.png" />
-          </div>
-          <div class="solution-content">
-            <h1>Eat Well</h1>
-            <p>
-              Seasonal local produce — fresher than supermarket, higher in
-              nutrients, grown without long storage.
-            </p>
+        <div class="hero-media" aria-label="Fresh groceries and local produce">
+          <img src="assets/hero.png" alt="Fresh produce, grocery bags, and delivery boxes" />
+          <div class="harvest-note">
+            <strong>48 hr</strong>
+            <span>farm-to-kitchen freshness</span>
           </div>
         </div>
-        <div class="solution-item">
-          <div class="solution-img">
-            <img src="/assets/Frame (1).png" />
-          </div>
-          <div class="solution-content">
-            <h1>Less fuss</h1>
-            <p>
-              No market runs. No meal planning. No forgotten items. Your kitchen
-              runs on autopilot.
-            </p>
-          </div>
-        </div>
-        <div class="solution-item">
-          <div class="solution-img">
-            <img src="/assets/Frame (2).png" />
-          </div>
-          <div class="solution-content">
-            <h1>One box</h1>
-            <p>
-              Vegetables, meal kits, pharmacy, dairy — sourced, sorted, and at
-              your door anytime. and at your door anytime.
-            </p>
-          </div>
-        </div>
-      </div>
+      </section>
 
-      <!--Explore what we have-->
-
-      <div class="box-container">
-        <div class="explore">
-          <div class="explore-content">
-            <h1>Explore what we have</h1>
-          </div>
+      <section class="feature-strip section-shell" aria-label="Zama promises">
+        <div>
+          <span>01</span>
+          <p>Farm-to-door Freshness</p>
         </div>
-        <div class="box vegetable-box">
-          <div class="explore-img">
-            <img src="/assets/vegetableBox.png" />
+        <div>
+          <span>02</span>
+          <p>100% locally sourced</p>
+        </div>
+        <div>
+          <span>03</span>
+          <p>Doorstep delivery</p>
+        </div>
+        <div>
+          <span>04</span>
+          <p>Zero waste packaging</p>
+        </div>
+      </section>
+
+      <section class="values section-shell" aria-label="Why Zama works">
+        <article class="value-card">
+          <img src="assets/Frame.png" alt="" aria-hidden="true" />
+          <h2>Eat Well</h2>
+          <p>
+            Seasonal local produce, fresher than supermarkets and grown without
+            long storage.
+          </p>
+        </article>
+
+        <article class="value-card">
+          <img src="assets/Frame (1).png" alt="" aria-hidden="true" />
+          <h2>Less fuss</h2>
+          <p>
+            No market runs. No meal planning. No forgotten items. Your kitchen
+            runs on autopilot.
+          </p>
+        </article>
+
+        <article class="value-card">
+          <img src="assets/Frame (2).png" alt="" aria-hidden="true" />
+          <h2>One box</h2>
+          <p>
+            Vegetables, meal kits, pharmacy, dairy, and pantry basics sorted in
+            one delivery.
+          </p>
+        </article>
+      </section>
+
+      <section class="products section-shell" id="subscriptions" aria-labelledby="products-title">
+        <div class="section-heading section-heading-center">
+          <p class="section-kicker">Subscriptions</p>
+          <h2 id="products-title">Explore what we have</h2>
+        </div>
+
+        <article class="product-row">
+          <div class="product-art">
+            <img src="assets/vegetableBox.png" alt="Vegetable box with fresh greens" />
           </div>
-          <div class="explore-content">
-            <h1>Vegetable Box</h1>
+          <div class="product-copy">
+            <p class="product-label">Weekly fresh box</p>
+            <h3>Vegetable Box</h3>
             <p>
               Farm fresh vegetables, picked with care from Bhutanese hillside
               farms.
             </p>
-            <button>Get this box</button>
-            <button>Explore Varieties</button>
+            <div class="button-row">
+              <a class="btn btn-primary" href="#waitlist">Get this box</a>
+              <a class="btn btn-outline" href="#subscriptions">Explore Varieties</a>
+            </div>
           </div>
-        </div>
+        </article>
 
-        <div class="box fruit-box">
-          <div class="explore-img">
-            <img src="/assets/fruit box.png" />
+        <article class="product-row product-row-reverse">
+          <div class="product-art">
+            <img src="assets/fruit box.png" alt="Fruit box with seasonal fruit" />
           </div>
-          <div class="explore-content">
-            <h1>Fruit Box</h1>
+          <div class="product-copy">
+            <p class="product-label">Peak ripeness</p>
+            <h3>Fruit Box</h3>
+            <p>Seasonal fruits, naturally sweet and sourced at peak ripeness.</p>
+            <div class="button-row">
+              <a class="btn btn-primary" href="#waitlist">Get this box</a>
+              <a class="btn btn-outline" href="#subscriptions">Explore Varieties</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-row">
+          <div class="product-art">
+            <img src="assets/grocery box.png" alt="Grocery box with pantry essentials" />
+          </div>
+          <div class="product-copy">
+            <p class="product-label">Everyday staples</p>
+            <h3>Grocery Box</h3>
+            <p>Everyday pantry essentials: grains, pulses, oils, and spices.</p>
+            <div class="button-row">
+              <a class="btn btn-primary" href="#waitlist">Get this box</a>
+              <a class="btn btn-outline" href="#subscriptions">Explore Items</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-row product-row-reverse">
+          <div class="product-art">
+            <img src="assets/mealkit box.png" alt="Meal kit box with pre-portioned ingredients" />
+          </div>
+          <div class="product-copy">
+            <p class="product-label">Recipes included</p>
+            <h3>Meal Kit Box</h3>
             <p>
-              Seasonal fruits, naturally sweet and sourced at peak ripeness.
+              Pre-portioned ingredients with recipes, farmer notes, and
+              dietician guidance.
             </p>
-            <button>Get this box</button>
-            <button>Explore Varieties</button>
+            <div class="button-row">
+              <a class="btn btn-primary" href="#meal-kits">Get this box</a>
+              <a class="btn btn-outline" href="#meal-kits">Explore Varieties</a>
+            </div>
           </div>
-        </div>
-        <div class="box grocery-box">
-          <div class="explore-img">
-            <img src="/assets/grocery box.png" />
+        </article>
+
+        <article class="product-row">
+          <div class="product-art">
+            <img src="assets/allInOneBox.png" alt="All-in-one box with groceries and produce" />
           </div>
-          <div class="explore-content">
-            <h1>Grocery Box</h1>
+          <div class="product-copy">
+            <p class="product-label">Full kitchen refill</p>
+            <h3>All in One Box</h3>
             <p>
-              Everyday pantry essentials — grains, pulses, oils, and spices.
-            </p>
-            <button>Get this box</button>
-            <button>Explore Items</button>
-          </div>
-        </div>
-        <div class="box mealKit-Box">
-          <div class="explore-img">
-            <img src="/assets/mealkit box.png" />
-          </div>
-          <div class="explore-content">
-            <h1>Meal Kit Box</h1>
-            <p>
-              Pre-portioned ingredients with recipes, farmer and dietician
-              notes..
-            </p>
-            <button>Get this box</button>
-            <button>Explore Varieties</button>
-          </div>
-        </div>
-        <div class="box AllInOneBox">
-          <div class="explore-img">
-            <img src="/assets/allInOneBox.png" />
-          </div>
-          <div class="explore-content">
-            <h1>All in One Box</h1>
-            <p>
-              Groceries, vegetables, fruits, meat, pharmacy & supplements —
+              Groceries, vegetables, fruits, meat, pharmacy and supplements,
               everything in a single delivery.
             </p>
-            <button>Get this box</button>
-            <button>See full content</button>
-          </div>
-        </div>
-      </div>
-
-      <!--Mealkit plans-->
-
-      <div class="meal-container">
-        <div class="Meal-selection">
-          <h2>Dont know what to cook?</h2>
-          <div class="mealSelection">
-            <h1>Let us plan it for you!</h1>
-            <button>See all Meal Kits</button>
-          </div>
-        </div>
-        <div class="Meal-container">
-          <div class="Meal-item">
-            <div class="orderKit-container">
-              <div class="orderKit-description">
-                <button>Balanced high fibre</button>
-                <h2>Breakfast Kit</h2>
-                <p>Eggs, avocado, oats, and greens.</p>
-                <p>From Nu 180/day</p>
-              </div>
-              <div class="orderkit-image">
-                <img src="assets/orderkit.png" alt="orderkit" />
-              </div>
-            </div>
-            <button class="orderkit-btn">Order Kit</button>
-          </div>
-          <div class="Meal-item">
-            <div class="orderKit-container">
-              <div class="orderKit-description">
-                <button>Balanced high fibre</button>
-                <h2>Breakfast Kit</h2>
-                <p>Eggs, avocado, oats, and greens.</p>
-                <p>From Nu 180/day</p>
-              </div>
-              <div class="orderkit-image">
-                <img src="assets/orderkit.png" alt="orderkit" />
-              </div>
-            </div>
-            <button class="orderkit-btn">Order Kit</button>
-          </div>
-          <div class="Meal-item">
-            <div class="orderKit-container">
-              <div class="orderKit-description">
-                <button>Balanced high fibre</button>
-                <h2>Breakfast Kit</h2>
-                <p>Eggs, avocado, oats, and greens.</p>
-                <p>From Nu 180/day</p>
-              </div>
-              <div class="orderkit-image">
-                <img src="assets/orderkit.png" alt="orderkit" />
-              </div>
-            </div>
-            <button class="orderkit-btn">Order Kit</button>
-          </div>
-        </div>
-        <div class="dietecian-container">
-          <!-- <div class="diet-item">
-        </div> -->
-          <div class="diet-container">
-            <i class="hgi hgi-stroke hgi-rounded hgi-health"></i>
-            <div class="diet-description">
-              <p>Every kit is designed by our in-house dietician.</p>
-              <p>
-                Macros, micronutrients, and your goal — all factored in. Members
-                get 1-on-1 consultations.
-              </p>
+            <div class="button-row">
+              <a class="btn btn-primary" href="#waitlist">Get this box</a>
+              <a class="btn btn-outline" href="#subscriptions">See full content</a>
             </div>
           </div>
-          <button>Learn More</button>
-        </div>
-      </div>
-      <!--How it works-->
+        </article>
+      </section>
 
-      <div class="working-container">
-        <div class="working-item">
-          <div>Choose.</div>
-          <div class="step">1</div>
-          <img src="assets/choose (2).png" alt="choose" />
-        </div>
-        <!-- <img src="assets/line.png" alt="arrow"> -->
-        <i class="hgi hgi-stroke hgi-rounded hgi-arrow-right-02"></i>
-
-        <div class="working-item">
-          <div>Packed.</div>
-          <div class="step">2</div>
-          <img src="assets/packed.png" alt="packed" />
-        </div>
-        <i class="hgi hgi-stroke hgi-rounded hgi-arrow-right-02"></i>
-        <!-- <img src="assets/line.png" alt="arrow"> -->
-
-        <div class="working-item">
-          <div>Delivered.</div>
-          <div class="step">3</div>
-          <img src="assets/delivered (2).png" alt="delivered" />
-        </div>
-        <i class="hgi hgi-stroke hgi-rounded hgi-arrow-right-02"></i>
-        <!-- <img src="assets/line.png" cclass="arrow" alt="arrow"> -->
-
-        <div class="working-item">
-          <div>Cook.</div>
-          <div class="step">4</div>
-          <img src="assets/cook (2).png" class="arrow" alt="cook" />
-        </div>
-        <i class="hgi hgi-stroke hgi-rounded hgi-arrow-right-02"></i>
-        <!-- <img src="assets/line.png" class="arrow" alt="arrow"> -->
-
-        <div class="working-item">
-          <div>Repeat.</div>
-          <div class="step">5</div>
-          <img src="assets/choose (2).png" class="arrow" alt="repeat" />
+      <section class="meal-kits section-shell" id="meal-kits" aria-labelledby="meal-title">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="section-kicker">Meal kits</p>
+            <h2 id="meal-title">Don't know what to cook?</h2>
+            <p>Let us plan it for you.</p>
+          </div>
+          <a class="btn btn-outline" href="#waitlist">See all Meal Kits</a>
         </div>
 
-        <!-- <div class="process">
-        <div>Choose.</div>
-        <div>Packed.</div>
-          <div>Delivered.</div>
-        <div>Cook.</div>
-        <div>Repeat.</div>
-      </div>
-      <div class="steps">
-        <div class="step">1</div>
-        <i class="hgi hgi-stroke hgi-rounded hgi-arrow-right-02"></i>
-        <div class="step">2</div>
-        <i class="hgi hgi-stroke hgi-rounded hgi-arrow-right-02"></i>
-        <div class="step">3</div>
-        <i class="hgi hgi-stroke hgi-rounded hgi-arrow-right-02"></i>
-        <div class="step">4</div>
-        <i class="hgi hgi-stroke hgi-rounded hgi-arrow-right-02"></i>
-        <div class="step">5</div>
-      </div>
-      <div class="images">
-        <img src="assets/choose (2).png" alt="choose" />
-        <img src="assets/packed.png" alt="packed" />
-        <img src="assets/delivered (2).png" alt="delivered" />
-        <img src="assets/cook (2).png" alt="cook" />
-        <img src="assets/choose (2).png" alt="repeat" />
-      </div> -->
-      </div>
-
-      <div class="topPick-container">
-        <div class="description">
-          <p>This week’s top picks</p>
-          <h3>Made with whats fresh now.</h3>
-        </div>
-        <div class="topPicks">
-          <div class="dish">
-            <div class="image">
-              <img src="assets/topPick.png" alt="topPick" />
+        <div class="kit-grid">
+          <article class="kit-card kit-card-yellow">
+            <div class="kit-copy">
+              <p class="pill">Balanced high fibre</p>
+              <h3>Breakfast Kit</h3>
+              <p>Eggs, avocado, oats, and greens.</p>
+              <strong>From Nu 180/day</strong>
             </div>
+            <img src="assets/orderkit.png" alt="Breakfast meal kit ingredients" />
+            <a class="btn btn-primary" href="#waitlist">Order Kit</a>
+          </article>
+
+          <article class="kit-card kit-card-green">
+            <div class="kit-copy">
+              <p class="pill">Family favourite</p>
+              <h3>Lunch Kit</h3>
+              <p>Rice, local vegetables, cheese, and spices.</p>
+              <strong>From Nu 220/day</strong>
+            </div>
+            <img src="assets/orderkit.png" alt="Lunch meal kit ingredients" />
+            <a class="btn btn-primary" href="#waitlist">Order Kit</a>
+          </article>
+
+          <article class="kit-card kit-card-yellow">
+            <div class="kit-copy">
+              <p class="pill">Quick dinner</p>
+              <h3>Dinner Kit</h3>
+              <p>Ready-to-cook seasonal meals for busy nights.</p>
+              <strong>From Nu 250/day</strong>
+            </div>
+            <img src="assets/orderkit.png" alt="Dinner meal kit ingredients" />
+            <a class="btn btn-primary" href="#waitlist">Order Kit</a>
+          </article>
+        </div>
+
+        <aside class="dietician-banner" aria-label="Dietician support">
+          <div class="health-mark" aria-hidden="true">+</div>
+          <div>
+            <h3>Every kit is designed by our in-house dietician.</h3>
+            <p>
+              Macros, micronutrients, and your goal are all factored in.
+              Members get one-on-one consultations.
+            </p>
+          </div>
+          <a class="btn btn-primary" href="#pricing">Learn More</a>
+        </aside>
+      </section>
+
+      <section class="process section-shell" id="how-it-works" aria-labelledby="process-title">
+        <div class="section-heading section-heading-center">
+          <p class="section-kicker">How it works</p>
+          <h2 id="process-title">From farm list to dinner table.</h2>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-step">
+            <h3>Choose.</h3>
+            <span>1</span>
+            <img src="assets/choose (2).png" alt="Choosing a produce box" />
+          </article>
+          <article class="process-step">
+            <h3>Packed.</h3>
+            <span>2</span>
+            <img src="assets/packed.png" alt="Packed grocery box" />
+          </article>
+          <article class="process-step">
+            <h3>Delivered.</h3>
+            <span>3</span>
+            <img src="assets/delivered (2).png" alt="Delivery arriving at the door" />
+          </article>
+          <article class="process-step">
+            <h3>Cook.</h3>
+            <span>4</span>
+            <img src="assets/cook (2).png" alt="Cooking fresh produce" />
+          </article>
+          <article class="process-step">
+            <h3>Repeat.</h3>
+            <span>5</span>
+            <img src="assets/choose (2).png" alt="Choosing the next weekly box" />
+          </article>
+        </div>
+      </section>
+
+      <section class="top-picks section-shell" aria-labelledby="top-picks-title">
+        <div class="top-picks-copy">
+          <p class="section-kicker">This week's top picks</p>
+          <h2 id="top-picks-title">Made with what's fresh now.</h2>
+        </div>
+
+        <div class="dish-grid">
+          <article class="dish-card">
+            <img src="assets/topPick.png" alt="Ema datshi meal kit" />
             <div>
-              <h3>Ema datshi kit</h3>
-              <p>~20mins.</p>
+              <h3>Ema Datshi Kit</h3>
+              <p>~20 mins</p>
             </div>
-          </div>
-          <div class="dish">
-            <div class="image">
-              <img src="assets/topPick.png" alt="topPick" />
-            </div>
+          </article>
+          <article class="dish-card">
+            <img src="assets/topPick.png" alt="Kewa datshi meal kit" />
             <div>
-              <h3>Kewa datshi kit</h3>
-              <p>~35mins.</p>
+              <h3>Kewa Datshi Kit</h3>
+              <p>~35 mins</p>
             </div>
-          </div>
-          <div class="dish">
-            <div class="image">
-              <img src="assets/topPick.png" alt="topPick" />
-            </div>
+          </article>
+          <article class="dish-card">
+            <img src="assets/topPick.png" alt="Cabbage fry meal kit" />
             <div>
-              <h3>cabbage fry kit</h3>
-              <p>~25mins.</p>
+              <h3>Cabbage Fry Kit</h3>
+              <p>~25 mins</p>
             </div>
-          </div>
+          </article>
         </div>
-      </div>
+      </section>
 
-      <div class="farmer-container">
-        <div class="farmer-description">
-          <h1>Every Ingredient has a Name.</h1>
-        </div>
-        <div class="description">
+      <section class="farmers section-shell" id="farmers" aria-labelledby="farmer-title">
+        <div class="split-heading section-heading">
+          <div>
+            <p class="section-kicker">Our farmers</p>
+            <h2 id="farmer-title">Every Ingredient has a Name.</h2>
+          </div>
           <p>
-            Every item on Zama — whether a single carrot or a full kit — comes
+            Every item on Zama, whether a single carrot or a full kit, comes
             from a named farm. We sell stories, not just produce.
           </p>
         </div>
-        <div class="farmer-portrait">
-          <div class="first-farmer">
-            <div class="farmer-img">
-              <img src="assets/farmer.png" alt="farmer" />
-              <div class="farmer-name">
-                <p>Tshewang Dorji</p>
-                <div>
-                  <p>Punakha Valley</p>
-                  <p>Organic greens and herbs</p>
-                </div>
-                <button>Read his story</button>
-              </div>
+
+        <div class="farmer-grid">
+          <article class="farmer-card">
+            <img src="assets/farmer.png" alt="Farmer Tshewang Dorji" />
+            <div>
+              <h3>Tshewang Dorji</h3>
+              <p>Punakha Valley</p>
+              <p>Organic greens and herbs</p>
+              <a class="btn btn-outline" href="#farmers">Read his story</a>
             </div>
-          </div>
-          <div class="second-farmer">
-            <div class="farmer-img">
-              <img src="assets/farmer.png" alt="farmer" />
-              <div class="farmer-name">
-                <h3>Choki Wangmo</h3>
-                <p>Thimphu Valley</p>
-                <p>Organic vegetables and fruits</p>
-                <button>Read her story</button>
-              </div>
+          </article>
+
+          <article class="farmer-card">
+            <img src="assets/farmer.png" alt="Farmer Choki Wangmo" />
+            <div>
+              <h3>Choki Wangmo</h3>
+              <p>Thimphu Valley</p>
+              <p>Organic vegetables and fruits</p>
+              <a class="btn btn-outline" href="#farmers">Read her story</a>
             </div>
-          </div>
-          <div class="third-farmer">
-            <div class="farmer-img">
-              <img src="assets/farmer.png" alt="farmer" />
-              <div class="farmer-name">
-                <h3>Tshewang Dorji</h3>
-                <p>Punakha Valley</p>
-                <p>Organic greens and herbs</p>
-                <button>Read his story</button>
-              </div>
+          </article>
+
+          <article class="farmer-card">
+            <img src="assets/farmer.png" alt="Farmer Sonam Lhamo" />
+            <div>
+              <h3>Sonam Lhamo</h3>
+              <p>Paro Valley</p>
+              <p>Root vegetables and dairy</p>
+              <a class="btn btn-outline" href="#farmers">Read her story</a>
             </div>
+          </article>
+
+          <article class="farmer-card">
+            <img src="assets/farmer.png" alt="Farmer Kinley Norbu" />
+            <div>
+              <h3>Kinley Norbu</h3>
+              <p>Wangdue Valley</p>
+              <p>Seasonal fruits and grains</p>
+              <a class="btn btn-outline" href="#farmers">Read his story</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-action">
+          <a class="btn btn-outline" href="#farmers">Meet more farmers</a>
+        </div>
+      </section>
+
+      <section class="pricing section-shell" id="pricing" aria-labelledby="pricing-title">
+        <div class="section-heading">
+          <p class="section-kicker">Membership</p>
+          <h2 id="pricing-title">Save more, eat better</h2>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <p class="plan-name">Free</p>
+            <h3>Nu 0<span>/month</span></h3>
+            <ul>
+              <li>Shop all fresh produce</li>
+              <li>Order any meal kit</li>
+              <li>Daily, weekly, or monthly orders</li>
+              <li>Standard delivery fee</li>
+            </ul>
+            <a class="btn btn-outline" href="#waitlist">Start For Free</a>
+          </article>
+
+          <article class="price-card featured-plan">
+            <p class="plan-name">Weekly</p>
+            <h3>Nu 499<span>/month</span></h3>
+            <ul>
+              <li>One recurring weekly box</li>
+              <li>Priority delivery windows</li>
+              <li>Member-only top picks</li>
+              <li>Pause anytime</li>
+            </ul>
+            <a class="btn btn-primary" href="#waitlist">Choose Weekly</a>
+          </article>
+
+          <article class="price-card">
+            <p class="plan-name">Family</p>
+            <h3>Nu 1000<span>/month</span></h3>
+            <ul>
+              <li>Two boxes per week</li>
+              <li>Meal kit swaps included</li>
+              <li>Reduced delivery fee</li>
+              <li>Dietician tips for every kit</li>
+            </ul>
+            <a class="btn btn-outline" href="#waitlist">Choose Family</a>
+          </article>
+
+          <article class="price-card">
+            <p class="plan-name">Plus</p>
+            <h3>Nu 1600<span>/month</span></h3>
+            <ul>
+              <li>Full kitchen refill box</li>
+              <li>Free standard delivery</li>
+              <li>One-on-one dietician check-ins</li>
+              <li>Early access to farmer batches</li>
+            </ul>
+            <a class="btn btn-outline" href="#waitlist">Choose Plus</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="plan-builder section-shell" aria-labelledby="plan-title">
+        <div class="plan-copy">
+          <p class="section-kicker">Zama app</p>
+          <h2 id="plan-title">Build your plan the way you eat.</h2>
+          <p>
+            Pick your box, set delivery days, swap items, and see the farmer
+            story behind each ingredient before it reaches your kitchen.
+          </p>
+          <div class="store-row">
+            <a class="store-badge" href="#waitlist">
+              <span>Download on the</span>
+              App Store
+            </a>
+            <a class="store-badge" href="#waitlist">
+              <span>Get it on</span>
+              Google Play
+            </a>
           </div>
         </div>
+
+        <div class="app-preview" aria-label="Zama mobile ordering preview">
+          <div class="app-topbar">
+            <span></span>
+            <strong>Today</strong>
+            <small>Nu 520</small>
+          </div>
+          <div class="delivery-card">
+            <p>Next delivery</p>
+            <h3>Vegetable Box + Dinner Kit</h3>
+            <span>Friday, 8:00 AM - 10:00 AM</span>
+          </div>
+          <div class="mini-map">
+            <span>Farm</span>
+            <i></i>
+            <span>Kitchen</span>
+          </div>
+          <div class="app-list">
+            <p><span></span> Punakha greens</p>
+            <p><span></span> Paro potatoes</p>
+            <p><span></span> Datshi kit</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <img src="assets/zama_logo.png" alt="Zama" />
+        <p>Local products, named farms, and calmer kitchens.</p>
       </div>
-    </div>
+      <nav aria-label="Footer navigation">
+        <a href="#how-it-works">How it Works</a>
+        <a href="#subscriptions">Subscriptions</a>
+        <a href="#meal-kits">Meal Kits</a>
+        <a href="#farmers">Farmers</a>
+      </nav>
+      <div>
+        <p>Thimphu, Bhutan</p>
+        <a href="mailto:hello@zama.bt">hello@zama.bt</a>
+      </div>
+    </footer>
 
     <script src="index.js"></script>
   </body>
