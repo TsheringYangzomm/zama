@@ -8,12 +8,13 @@
       content="Zama delivers local Bhutanese produce, groceries, and meal kits from named farms to your kitchen."
     />
     <title>Zama | Local Farm Boxes and Meal Kits</title>
+    <link rel="icon" type="image/png" href="assets/zama_logo.png" />
     <link rel="stylesheet" href="index.css" />
   </head>
   <body>
     <header class="site-header">
       <a class="brand" href="#top" aria-label="Zama home">
-        <img src="assets/zama_logo.png" alt="Zama" />
+        <img src="assets/zama_logo.png" width="144" height="94" alt="Zama" />
       </a>
 
       <nav class="site-nav" aria-label="Main navigation">
@@ -41,13 +42,25 @@
 
           <form class="waitlist-form" id="waitlist" aria-label="Join waitlist">
             <label class="sr-only" for="email">Email address</label>
-            <input id="email" type="email" placeholder="your@email.com" />
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              placeholder="your@email.com"
+            />
             <button class="btn btn-primary" type="submit">Join Waitlist</button>
           </form>
         </div>
 
         <div class="hero-media" aria-label="Fresh groceries and local produce">
-          <img src="assets/hero.png" alt="Fresh produce, grocery bags, and delivery boxes" />
+          <img
+            src="assets/hero.png"
+            width="612"
+            height="408"
+            alt="Fresh produce, grocery bags, and delivery boxes"
+            fetchpriority="high"
+          />
           <div class="harvest-note">
             <strong>48 hr</strong>
             <span>farm-to-kitchen freshness</span>
@@ -76,7 +89,7 @@
 
       <section class="values section-shell" aria-label="Why Zama works">
         <article class="value-card">
-          <img src="assets/Frame.png" alt="" aria-hidden="true" />
+          <img src="assets/Frame.png" width="162" height="187" alt="" aria-hidden="true" loading="lazy" decoding="async" />
           <h2>Eat Well</h2>
           <p>
             Seasonal local produce, fresher than supermarkets and grown without
@@ -85,7 +98,7 @@
         </article>
 
         <article class="value-card">
-          <img src="assets/Frame (1).png" alt="" aria-hidden="true" />
+          <img src="assets/Frame (1).png" width="149" height="141" alt="" aria-hidden="true" loading="lazy" decoding="async" />
           <h2>Less fuss</h2>
           <p>
             No market runs. No meal planning. No forgotten items. Your kitchen
@@ -94,7 +107,7 @@
         </article>
 
         <article class="value-card">
-          <img src="assets/Frame (2).png" alt="" aria-hidden="true" />
+          <img src="assets/Frame (2).png" width="149" height="143" alt="" aria-hidden="true" loading="lazy" decoding="async" />
           <h2>One box</h2>
           <p>
             Vegetables, meal kits, pharmacy, dairy, and pantry basics sorted in
@@ -111,7 +124,7 @@
 
         <article class="product-row">
           <div class="product-art">
-            <img src="assets/vegetableBox.png" alt="Vegetable box with fresh greens" />
+            <img src="assets/vegetableBox.png" width="346" height="264" alt="Vegetable box with fresh greens" loading="lazy" decoding="async" />
           </div>
           <div class="product-copy">
             <p class="product-label">Weekly fresh box</p>
@@ -129,7 +142,7 @@
 
         <article class="product-row product-row-reverse">
           <div class="product-art">
-            <img src="assets/fruit box.png" alt="Fruit box with seasonal fruit" />
+            <img src="assets/fruit box.png" width="395" height="324" alt="Fruit box with seasonal fruit" loading="lazy" decoding="async" />
           </div>
           <div class="product-copy">
             <p class="product-label">Peak ripeness</p>
@@ -144,7 +157,7 @@
 
         <article class="product-row">
           <div class="product-art">
-            <img src="assets/grocery box.png" alt="Grocery box with pantry essentials" />
+            <img src="assets/grocery box.png" width="408" height="261" alt="Grocery box with pantry essentials" loading="lazy" decoding="async" />
           </div>
           <div class="product-copy">
             <p class="product-label">Everyday staples</p>
@@ -159,7 +172,7 @@
 
         <article class="product-row product-row-reverse">
           <div class="product-art">
-            <img src="assets/mealkit box.png" alt="Meal kit box with pre-portioned ingredients" />
+            <img src="assets/mealkit box.png" width="384" height="281" alt="Meal kit box with pre-portioned ingredients" loading="lazy" decoding="async" />
           </div>
           <div class="product-copy">
             <p class="product-label">Recipes included</p>
@@ -177,7 +190,7 @@
 
         <article class="product-row">
           <div class="product-art">
-            <img src="assets/allInOneBox.png" alt="All-in-one box with groceries and produce" />
+            <img src="assets/allInOneBox.png" width="328" height="353" alt="All-in-one box with groceries and produce" loading="lazy" decoding="async" />
           </div>
           <div class="product-copy">
             <p class="product-label">Full kitchen refill</p>
@@ -212,7 +225,7 @@
               <p>Eggs, avocado, oats, and greens.</p>
               <strong>From Nu 180/day</strong>
             </div>
-            <img src="assets/orderkit.png" alt="Breakfast meal kit ingredients" />
+            <img src="assets/orderkit.png" width="628" height="692" alt="Breakfast meal kit ingredients" loading="lazy" decoding="async" />
             <a class="btn btn-primary" href="#waitlist">Order Kit</a>
           </article>
 
@@ -223,7 +236,7 @@
               <p>Rice, local vegetables, cheese, and spices.</p>
               <strong>From Nu 220/day</strong>
             </div>
-            <img src="assets/orderkit.png" alt="Lunch meal kit ingredients" />
+            <img src="assets/orderkit.png" width="628" height="692" alt="Lunch meal kit ingredients" loading="lazy" decoding="async" />
             <a class="btn btn-primary" href="#waitlist">Order Kit</a>
           </article>
 
@@ -234,7 +247,7 @@
               <p>Ready-to-cook seasonal meals for busy nights.</p>
               <strong>From Nu 250/day</strong>
             </div>
-            <img src="assets/orderkit.png" alt="Dinner meal kit ingredients" />
+            <img src="assets/orderkit.png" width="628" height="692" alt="Dinner meal kit ingredients" loading="lazy" decoding="async" />
             <a class="btn btn-primary" href="#waitlist">Order Kit</a>
           </article>
         </div>
@@ -262,27 +275,27 @@
           <article class="process-step">
             <h3>Choose.</h3>
             <span>1</span>
-            <img src="assets/choose (2).png" alt="Choosing a produce box" />
+            <img src="assets/choose (2).png" width="640" height="824" alt="Choosing a produce box" loading="lazy" decoding="async" />
           </article>
           <article class="process-step">
             <h3>Packed.</h3>
             <span>2</span>
-            <img src="assets/packed.png" alt="Packed grocery box" />
+            <img src="assets/packed.png" width="820" height="700" alt="Packed grocery box" loading="lazy" decoding="async" />
           </article>
           <article class="process-step">
             <h3>Delivered.</h3>
             <span>3</span>
-            <img src="assets/delivered (2).png" alt="Delivery arriving at the door" />
+            <img src="assets/delivered (2).png" width="820" height="852" alt="Delivery arriving at the door" loading="lazy" decoding="async" />
           </article>
           <article class="process-step">
             <h3>Cook.</h3>
             <span>4</span>
-            <img src="assets/cook (2).png" alt="Cooking fresh produce" />
+            <img src="assets/cook (2).png" width="972" height="768" alt="Cooking fresh produce" loading="lazy" decoding="async" />
           </article>
           <article class="process-step">
             <h3>Repeat.</h3>
             <span>5</span>
-            <img src="assets/choose (2).png" alt="Choosing the next weekly box" />
+            <img src="assets/choose (2).png" width="640" height="824" alt="Choosing the next weekly box" loading="lazy" decoding="async" />
           </article>
         </div>
       </section>
@@ -295,21 +308,21 @@
 
         <div class="dish-grid">
           <article class="dish-card">
-            <img src="assets/topPick.png" alt="Ema datshi meal kit" />
+            <img src="assets/topPick.png" width="304" height="272" alt="Ema datshi meal kit" loading="lazy" decoding="async" />
             <div>
               <h3>Ema Datshi Kit</h3>
               <p>~20 mins</p>
             </div>
           </article>
           <article class="dish-card">
-            <img src="assets/topPick.png" alt="Kewa datshi meal kit" />
+            <img src="assets/topPick.png" width="304" height="272" alt="Kewa datshi meal kit" loading="lazy" decoding="async" />
             <div>
               <h3>Kewa Datshi Kit</h3>
               <p>~35 mins</p>
             </div>
           </article>
           <article class="dish-card">
-            <img src="assets/topPick.png" alt="Cabbage fry meal kit" />
+            <img src="assets/topPick.png" width="304" height="272" alt="Cabbage fry meal kit" loading="lazy" decoding="async" />
             <div>
               <h3>Cabbage Fry Kit</h3>
               <p>~25 mins</p>
@@ -332,7 +345,7 @@
 
         <div class="farmer-grid">
           <article class="farmer-card">
-            <img src="assets/farmer.png" alt="Farmer Tshewang Dorji" />
+            <img src="assets/farmer-card.jpg" width="720" height="642" alt="Farmer Tshewang Dorji" loading="lazy" decoding="async" />
             <div>
               <h3>Tshewang Dorji</h3>
               <p>Punakha Valley</p>
@@ -342,7 +355,7 @@
           </article>
 
           <article class="farmer-card">
-            <img src="assets/farmer.png" alt="Farmer Choki Wangmo" />
+            <img src="assets/farmer-card.jpg" width="720" height="642" alt="Farmer Choki Wangmo" loading="lazy" decoding="async" />
             <div>
               <h3>Choki Wangmo</h3>
               <p>Thimphu Valley</p>
@@ -352,7 +365,7 @@
           </article>
 
           <article class="farmer-card">
-            <img src="assets/farmer.png" alt="Farmer Sonam Lhamo" />
+            <img src="assets/farmer-card.jpg" width="720" height="642" alt="Farmer Sonam Lhamo" loading="lazy" decoding="async" />
             <div>
               <h3>Sonam Lhamo</h3>
               <p>Paro Valley</p>
@@ -362,7 +375,7 @@
           </article>
 
           <article class="farmer-card">
-            <img src="assets/farmer.png" alt="Farmer Kinley Norbu" />
+            <img src="assets/farmer-card.jpg" width="720" height="642" alt="Farmer Kinley Norbu" loading="lazy" decoding="async" />
             <div>
               <h3>Kinley Norbu</h3>
               <p>Wangdue Valley</p>
@@ -481,7 +494,7 @@
 
     <footer class="site-footer">
       <div>
-        <img src="assets/zama_logo.png" alt="Zama" />
+        <img src="assets/zama_logo.png" width="144" height="94" alt="Zama" loading="lazy" decoding="async" />
         <p>Local products, named farms, and calmer kitchens.</p>
       </div>
       <nav aria-label="Footer navigation">
