@@ -32,8 +32,14 @@
     <main id="top">
       <section class="hero section-shell" aria-labelledby="hero-title">
         <div class="hero-content">
-          <p class="eyebrow">Bhutan's First Farm to Kitchen Delivery</p>
-          <h1 id="hero-title">Local Products to your door. No Middleman.</h1>
+          <p class="eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Bhutan's First Farm to Kitchen Delivery
+          </p>
+          <h1 id="hero-title">
+            Local products<br />
+            to your door. <span>No Middleman.</span>
+          </h1>
           <p class="hero-copy">
             Fresh groceries, meal kits, wellness essentials and local farm
             products, delivered when you need them.
@@ -44,13 +50,32 @@
             <input id="email" type="email" placeholder="your@email.com" />
             <button class="btn btn-primary" type="submit">Join Waitlist</button>
           </form>
+          <p class="form-status" id="waitlist-status" role="status" aria-live="polite"></p>
+
+          <div class="trust-row" aria-label="Zama network stats">
+            <span>Named farms</span>
+            <span>Live harvest windows</span>
+            <span>48 hr freshness ledger</span>
+          </div>
         </div>
 
         <div class="hero-media" aria-label="Fresh groceries and local produce">
+          <div class="orbital-rings" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </div>
           <img src="assets/hero.png" alt="Fresh produce, grocery bags, and delivery boxes" />
-          <div class="harvest-note">
+          <div class="harvest-note floating-stat">
             <strong>48 hr</strong>
             <span>farm-to-kitchen freshness</span>
+          </div>
+          <div class="floating-stat hero-stat hero-stat-left">
+            <strong>100%</strong>
+            <span>local batch traceability</span>
+          </div>
+          <div class="floating-stat hero-stat hero-stat-right">
+            <strong>Nu 0</strong>
+            <span>middleman markup</span>
           </div>
         </div>
       </section>
